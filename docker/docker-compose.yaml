@@ -1,0 +1,10 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ..:/workspace:cached
+      - ~/.claude:/root/.claude
+      - /var/run/docker.sock:/var/run/docker.sock
+    command: sleep infinity

@@ -1,0 +1,18 @@
+{
+  "name": "container-maker-devcontainer",
+  "dockerComposeFile": ["../docker/docker-compose.yaml"],
+  "service": "app",
+  "workspaceFolder": "/workspace",
+  "postCreateCommand": "echo 'alias ll=\"ls -al\"' >> ~/.bashrc",
+  "runArgs": [
+    "--group-add=1001"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker",
+        "anthropic.claude-code"
+      ]
+    }
+  }
+}
